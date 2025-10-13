@@ -1,0 +1,3 @@
+## Giới thiệu (EPAM — Senior Frontend, React/Next.js)
+
+Mình là full‑stack generalist, mạnh về frontend. Gần đây mình nâng coverage tự động 35% → 75% (giảm ~30% lỗi prod), chuẩn hoá CI/CD giúp phát hành an toàn hơn, và xây lớp BFF cùng report builder tự phục vụ để tăng tốc thử nghiệm sản phẩm. Ở FE mình làm hàng ngày với React, TypeScript, Redux/Context và testing bằng RTL/MSW/Playwright. Mình ưu tiên code dễ bảo trì, accessibility và trade‑off thực dụng. Tại EPAM, mình muốn áp dụng trải nghiệm này để xây các trải nghiệm Next.js tin cậy, mở rộng tốt, phối hợp chặt với Product/Design/BE trong môi trường async‑first.

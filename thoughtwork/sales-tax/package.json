@@ -1,0 +1,32 @@
+{
+  "name": "sales-tax-interview",
+  "version": "1.0.0",
+  "description": "Sales Tax System - Pair Programming Interview",
+  "main": "src/SalesTaxCalculator.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "start": "node src/SalesTaxCalculator.js"
+  },
+  "keywords": [
+    "sales",
+    "tax",
+    "interview",
+    "pair-programming"
+  ],
+  "author": "Thoughtworks Interview",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverage": true,
+    "coverageDirectory": "coverage",
+    "coverageReporters": [
+      "text",
+      "lcov",
+      "html"
+    ]
+  }
+}

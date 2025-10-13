@@ -1,0 +1,3 @@
+## Self-introduction (EPAM — Senior Frontend, React/Next.js)
+
+I’m a senior full‑stack generalist with a strong frontend focus. Recently I’ve led initiatives that raised automated test coverage from 35% to 75% (~30% fewer production bugs), standardized CI/CD for safer releases, and introduced a BFF layer and a self‑serve report builder to speed up product iteration. On the frontend I work daily with React, TypeScript, Redux/Context, and testing with RTL/MSW/Playwright. I value clean, maintainable code, accessibility, and pragmatic trade‑offs. At EPAM, I’d bring this breadth to build reliable, scalable Next.js experiences while collaborating closely across product, design, and backend in an async‑first environment.
