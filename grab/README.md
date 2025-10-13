@@ -14,10 +14,74 @@ Tài liệu chuẩn bị phỏng vấn cho vòng **System Design & Logic** tại
 
 ---
 
+## 📁 File Structure Overview
+
+```
+grab/
+│
+├─ 🚀 QUICK_START.md                    ⭐ Đọc trước tiên!
+│  └─ Hôm nay làm gì? Priority? Checklist?
+│
+├─ 🎯 ACTUAL_INTERVIEW_QUESTIONS.md     ⭐ Priority 1
+│  └─ Bar Chart + Valid Parentheses (Real questions!)
+│
+├─ 🏗️ SYSTEM_DESIGN_INTERVIEW_FORMAT.md ⭐ Priority 2
+│  └─ GrabFood Tracking (45-60 min structure)
+│
+├─ 🔄 COMPLETE_WORKFLOW.md              📚 Detailed
+│  └─ Timeline 5 ngày + System flow (chi tiết)
+│
+├─ 🖼️ WORKFLOW_DIAGRAM.md               ⭐ Single View
+│  └─ Toàn bộ workflow trong 1 pic!
+│
+├─ ⚡ QUICK_SOLUTIONS.md                 💡 Before interview
+│  └─ Copy-paste code (30 min review)
+│
+├─ 📖 INTERVIEW_PREPARATION.md          📚 Comprehensive
+│  └─ Frontend + System Design guide
+│
+├─ 🗺️ GRABFOOD_TRACKING_DESIGN.md       📚 Technical
+│  └─ Frontend implementation details
+│
+├─ 🏗️ SYSTEM_DESIGN_SCENARIOS.md        📚 More examples
+│  └─ Ride booking, Payment, Analytics
+│
+├─ 💻 CODING_CHALLENGES.md               📚 Practice
+│  └─ Auto-complete, Infinite scroll
+│
+└─ ⚡ QUICK_REVIEW_CHECKLIST.md          💡 1 day before
+   └─ Emergency cheat sheet
+```
+
+**🎯 Đọc theo thứ tự:**
+1. 🚀 QUICK_START.md (5 min) → Biết làm gì
+2. 🎯 ACTUAL_INTERVIEW_QUESTIONS.md (2h) → Real coding questions
+3. 🏗️ SYSTEM_DESIGN_INTERVIEW_FORMAT.md (2h) → System design
+4. Còn lại đọc khi cần!
+
+---
+
 ## 📚 Tài liệu chuẩn bị
 
+### 🚀 START HERE: [QUICK_START.md](./QUICK_START.md) ⚡⭐
+**👈 ĐỌC FILE NÀY TRƯỚC TIÊN!**
+
+Quick guide cho hôm nay:
+- ✅ **Làm gì hôm nay?** (13 Oct - Timeline chi tiết)
+- ✅ **9 files đọc theo thứ tự nào?** (Priority ranking)
+- ✅ **Study priority** (Ngày nào đọc gì)
+- ✅ **Daily checklist** (Tick off từng ngày)
+- ✅ **Quick tips** (Code snippets, phrases)
+- ✅ **Success criteria** (Khi nào ready?)
+- ✅ **Emergency contacts** (Stuck thì nói gì?)
+
+**Thời gian đọc**: 5-10 phút  
+**Action**: Follow checklist ngay!
+
+---
+
 ### 1. [INTERVIEW_PREPARATION.md](./INTERVIEW_PREPARATION.md) 📖
-**Tài liệu chính - đọc trước tiên**
+**Tài liệu comprehensive guide**
 
 Nội dung:
 - ✅ Checklist chuẩn bị theo timeline
@@ -138,10 +202,99 @@ Quick reference:
 
 ---
 
+### 7. [SYSTEM_DESIGN_INTERVIEW_FORMAT.md](./SYSTEM_DESIGN_INTERVIEW_FORMAT.md) 🎯📊
+**⭐ SYSTEM DESIGN ROUND - Must Read Before Interview**
+
+Complete GrabFood Tracking System Design theo đúng format interview:
+- ✅ **45-60 min structure** với time management
+- ✅ **Justify mọi design decision** (Why? Trade-offs?)
+- ✅ **Data modeling** (PostgreSQL, TimescaleDB, Redis)
+- ✅ **Scalability analysis** (100k concurrent users)
+- ✅ **Security** (Auth, Rate limiting, GDPR)
+- ✅ **Testing strategy** (Unit, Integration, Load, Chaos)
+- ✅ **Monitoring** (Metrics, Tracing, Alerting)
+- ✅ **Cost optimization**
+- ✅ **Follow-up questions** & answers
+- ✅ **Discussion prompts** về experience
+
+**Perfect for**: Practice như thật trước System Design round
+
+---
+
+### 8. [GRABFOOD_TRACKING_DESIGN.md](./GRABFOOD_TRACKING_DESIGN.md) 🗺️
+**Technical Implementation Details**
+
+Deep dive vào implementation:
+- Frontend architecture (React, TypeScript, WebSocket)
+- Map integration (Mapbox, Google Maps)
+- State management (Zustand)
+- Real-time communication
+- Performance optimization
+
+**Perfect for**: Technical deep dive questions
+
+---
+
+### 9. [COMPLETE_WORKFLOW.md](./COMPLETE_WORKFLOW.md) 🔄⭐
+**⭐ TOÀN BỘ WORKFLOW - Study Plan + System Flow**
+
+**Part 1: Interview Prep Workflow** (Timeline chi tiết 5 ngày):
+- ✅ Ngày 13 Oct (hôm nay): 4-5 giờ study plan
+- ✅ Ngày 14 Oct: Practice + Present
+- ✅ Ngày 15 Oct: Mock interview
+- ✅ Ngày 16 Oct: Final review
+- ✅ Ngày 17 Oct: Interview day schedule
+
+**Part 2: System Technical Workflow** (7 flows chính):
+- 🔄 Flow 1: Customer places order
+- 🔄 Flow 2: Driver assignment
+- 🔄 Flow 3: Real-time location tracking (3s interval)
+- 🔄 Flow 4: ETA calculation (ML model)
+- 🔄 Flow 5: Order status changes
+- 🔄 Flow 6: Delivery complete
+- 🔄 Flow 7: Error handling & fallbacks
+
+**Includes**:
+- Complete data flow diagrams
+- Error handling scenarios
+- Performance metrics flow
+- Security flow
+- Auto-scaling flow
+- Order lifecycle example (0 → 25 min)
+
+**Perfect for**: Hiểu toàn bộ hệ thống end-to-end + Study timeline
+
+---
+
+### 10. [WORKFLOW_DIAGRAM.md](./WORKFLOW_DIAGRAM.md) 🖼️⭐
+**⭐ WORKFLOW TRONG 1 PIC - Visual Overview**
+
+**Toàn bộ trong single view**:
+- ✅ **Interview Timeline**: 5 ngày visual diagram
+- ✅ **System Architecture**: 7 flows trong 1 pic
+- ✅ **Data Flow**: Write path + Read path
+- ✅ **Scaling**: Auto-scaling diagram
+- ✅ **Security**: Security flow
+- ✅ **Monitoring**: Metrics → Alerts
+- ✅ **Key Numbers**: 100k users, 3s updates, 33k msg/s
+- ✅ **Complete Checklist**: Everything in one view
+
+**Includes ASCII diagrams**:
+```
+Day 1 → Day 2 → Day 3 → Day 4 → Day 5 → Interview
+  ↓       ↓       ↓       ↓       ↓
+Flow 1 → Flow 2 → Flow 3 → ... → Complete!
+```
+
+**Perfect for**: Print & keep beside you during interview!
+
+---
+
 ## 📅 Lịch trình chuẩn bị
 
 ### 1 tuần trước (13-14 Oct)
-- [ ] ⭐ **PRIORITY**: Đọc [ACTUAL_INTERVIEW_QUESTIONS.md](./ACTUAL_INTERVIEW_QUESTIONS.md)
+- [ ] ⭐ **PRIORITY 1**: Đọc [ACTUAL_INTERVIEW_QUESTIONS.md](./ACTUAL_INTERVIEW_QUESTIONS.md)
+- [ ] ⭐ **PRIORITY 2**: Đọc [SYSTEM_DESIGN_INTERVIEW_FORMAT.md](./SYSTEM_DESIGN_INTERVIEW_FORMAT.md)
 - [ ] Đọc [INTERVIEW_PREPARATION.md](./INTERVIEW_PREPARATION.md)
 - [ ] Đọc [SYSTEM_DESIGN_SCENARIOS.md](./SYSTEM_DESIGN_SCENARIOS.md)
 - [ ] Practice Bar Chart + Valid Parentheses
@@ -153,14 +306,17 @@ Quick reference:
 
 ### 1 ngày trước (16 Oct)
 - [ ] ⭐ Re-practice [ACTUAL_INTERVIEW_QUESTIONS.md](./ACTUAL_INTERVIEW_QUESTIONS.md)
+- [ ] ⭐ Review [SYSTEM_DESIGN_INTERVIEW_FORMAT.md](./SYSTEM_DESIGN_INTERVIEW_FORMAT.md)
 - [ ] Đọc [QUICK_REVIEW_CHECKLIST.md](./QUICK_REVIEW_CHECKLIST.md)
-- [ ] Review key concepts
+- [ ] Practice presenting system design như thật
 - [ ] Prepare questions to ask
 - [ ] Test camera, mic, internet
 
 ### Ngày phỏng vấn (17 Oct)
-- [ ] Review buổi sáng (2-3 giờ)
-- [ ] Nghỉ ngơi trước interview
+- [ ] Review buổi sáng: [SYSTEM_DESIGN_INTERVIEW_FORMAT.md](./SYSTEM_DESIGN_INTERVIEW_FORMAT.md)
+- [ ] 30 phút trước: [QUICK_SOLUTIONS.md](./QUICK_SOLUTIONS.md)
+- [ ] Chuẩn bị giấy, bút để vẽ diagrams
+- [ ] Nghỉ ngơi, thư giãn
 - [ ] Join meeting 5-10 phút trước
 
 ---
@@ -179,13 +335,16 @@ Quick reference:
 
 ### System Design (40%)
 **Must know**:
-- ✅ Requirements clarification
-- ✅ High-level architecture
-- ✅ Database design
-- ✅ Scalability (caching, load balancing)
-- ✅ Trade-offs discussion
+- ✅ Requirements clarification (5 min)
+- ✅ High-level architecture (10 min)
+- ✅ Deep dive components (15 min)
+- ✅ Data modeling & storage (10 min)
+- ✅ Scalability, Security, Monitoring (10 min)
+- ✅ Testing strategy (5 min)
+- ✅ **Justify every decision** - "I chose X because..."
+- ✅ **Discuss trade-offs** - "X vs Y: pros/cons"
 
-**Practice**: Design Grab Food, Ride booking, Payment system
+**Practice**: [SYSTEM_DESIGN_INTERVIEW_FORMAT.md](./SYSTEM_DESIGN_INTERVIEW_FORMAT.md) - GrabFood Tracking (complete example)
 
 ### Communication (20%)
 **Must do**:
